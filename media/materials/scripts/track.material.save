@@ -1,0 +1,11 @@
+material track{
+    technique
+    {
+        pass
+        {
+            texture_unit
+            {
+                texture <image_name           }
+        }   
+    }
+}
